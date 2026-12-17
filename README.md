@@ -13,7 +13,7 @@ A hands-on lab: I built a static site in VS Code, served it from the Azure Stora
 
 ## Demo video
 
-
+▶️ **[Watch the Lab 01 video walkthrough](https://cdn.jsdelivr.net/gh/Abby26-au/azure-static-website-lab@main/Lab_01_Static_Website_Clean.mp4)**
 
 ## 1. Objective
 
