@@ -6,14 +6,14 @@ A hands-on lab: I built a static site in VS Code, served it from the Azure Stora
 |---|---|
 | **Outcome** | Static HTML page served from Azure Storage over HTTPS. Site confirmed working. |
 | **Azure services** | Storage account (StorageV2, Standard, LRS), Static website feature, `$web` container |
-| **Tools** | Windows PC, Visual Studio Code, Azure Portal, Azure CLI, web browser |
+| **Tools** | Windows PC, Visual Studio Code, Azure Portal, web browser |
 | **Skills shown** | Cloud hosting, endpoint troubleshooting, storage access control, documentation |
 
-📄  **Full write-up (PDF):** [Azure_Static_Website_Lab.pdf](Azure_Static_Website_Lab.pdf) 
+📄 **Full write-up (PDF):** [Azure_Static_Website_Lab.pdf](Azure_Static_Website_Lab.pdf/GitHub_Writeup_Azure_Static_Website_Lab%20%281%29.pdf)
 
 ## Demo video
 
- ▶️ **[Watch the video walkthrough on Loom](https://www.loom.com/share/f8957f13f31d4a84a5b88bc552487e61)**
+▶️ **[Watch the video walkthrough on Loom](https://www.loom.com/share/f8957f13f31d4a84a5b88bc552487e61)**
 
 ## 1. Objective
 
@@ -24,7 +24,7 @@ Create a static HTML site on a Windows PC, store it in the Azure Storage `$web` 
 ```mermaid
 flowchart LR
   subgraph Deploy["1 · Deploy / manage"]
-    A["Windows PC + VS Code<br/>Author index.html"] --> B["Azure Portal / CLI<br/>Upload & configure"] --> C["Storage account<br/>Static website enabled"]
+    A["Windows PC + VS Code<br/>Author index.html"] --> B["Azure Portal<br/>Upload & configure"] --> C["Storage account<br/>Static website enabled"]
   end
   subgraph Deliver["2 · Public delivery (read-only)"]
     D["Web browser<br/>Renders page over HTTPS"] --> E["Static website endpoint<br/>*.web.core.windows.net"] --> F["$web container<br/>index.html (text/html)"]
@@ -33,13 +33,11 @@ flowchart LR
 
 ## 3. Build and deploy (Azure Portal)
 
-1. **Create the HTML file** in VS Code: [site/index.html](site/index.html).
+1. **Create the HTML file** (`index.html`) in VS Code.
 2. **Create a storage account**: Standard performance, LRS redundancy, StorageV2 (general-purpose v2).
 3. **Enable Static website** (Data management > Static website), index document `index.html`, Save.
 4. **Upload** `index.html` to the root of the `$web` container (Content type `text/html`).
 5. **Open the Primary endpoint** `https://<account>.<zone>.web.core.windows.net`.
-
-**Repeatable version:** [scripts/deploy.sh](scripts/deploy.sh) does the whole lab with the Azure CLI; [scripts/cleanup.sh](scripts/cleanup.sh) deletes it.
 
 ## 4. Security: two different endpoints
 
