@@ -13,7 +13,7 @@ A hands-on lab: I built a static site in VS Code, served it from the Azure Stora
 
 ## Demo video
 
-▶️ **[Watch the video walkthrough on Loom](https://www.loom.com/share/f8957f13f31d4a84a5b88bc552487e61)**
+
 
 ## 1. Objective
 
